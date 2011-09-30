@@ -73,3 +73,10 @@ When you execute qsub processes above, it will send you emails indicating the su
    This is why it's important to name your job to reflect what it might be doing.
 
 
+### How do I run an interactive job that uses a lot of memory and/or cpu?
+
+In order to run interactive jobs you can call:
+
+    qsub -IV
+
+which will return a terminal when a slot on the remote cluster is available. You can use this terminal to launch your interactive job. Please ensure that you do not leave this interactive job running. Currently there is no wall time to restrict how long a job runs, but we do not expect interactive jobs to run for more 2-3 hours. If we see long running interactive jobs, we will impose limitations.
