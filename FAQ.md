@@ -75,7 +75,7 @@ When you execute qsub processes above, it will send you emails indicating the su
 
 ### How do I run an interactive job that uses a lot of memory and/or cpu?
 
-In order to run interactive jobs you can call:
+In order to run interactive jobs you can call (the V flag passes your local environment variables to the job execution site):
 
     qsub -IV
 
