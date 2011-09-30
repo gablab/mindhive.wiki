@@ -33,7 +33,7 @@ There are multiple ways to submit jobs.
 
 1. Easy way:
 
-        ezsub -c "sleep 20" -n my_sleep_job
+        /software/common/bin/ezsub -c "sleep 20" -n my_sleep_job
 
 2. More flexible but complex way:
 
