@@ -1,5 +1,7 @@
 How do I use the PBS submission system?
 
+[Link to Torque documentation from ClusterResources](http://www.adaptivecomputing.com/resources/docs/torque/index.php)
+
 **Initializing the PBS system**
 
 To enable the job submission system you need to first add PBS to the list of available modules.
