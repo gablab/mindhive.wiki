@@ -57,6 +57,19 @@ When you execute qsub processes above, it will send you emails indicating the su
 **Checking job/pbs status**
 
 1. pbsnodes: This command will give you the status of the queueing system.
-2. qstat: This will give you the status of the running jobs.
+2. qstat: This will give you the status of the running jobs. The -f and -a flags give more/different info.
 3. ~tkp/bin/iqstat: This will open an interactive terminal that will provide an interactive view of the status of the queue and running jobs.
+
+**Deleting jobs**
+
+1. Delete all your jobs:
+
+        qdel all
+
+2. Delete a specific job:
+
+        qdel job_id (you can see your job ids by looking at qstat or iqstat)
+
+   This is why it's important to name your job to reflect what it might be doing.
+
 
