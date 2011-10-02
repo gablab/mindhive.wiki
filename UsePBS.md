@@ -47,8 +47,8 @@ There are multiple ways to submit jobs.
         #PBS -V
         #PBS -N my_sleep_job
         #PBS -m abe
-```    
         sleep 20
+```
 
    Then execute via qsub:
 
