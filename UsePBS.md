@@ -42,16 +42,15 @@ There are multiple ways to submit jobs.
 
 3. Even more flexible and complex way. First create a shell script (mysleepscript.sh):
 
-```sh
-        #!/bin/bash
-        #PBS -V
-        #PBS -N my_sleep_job
-        #PBS -m abe
-        sleep 20
-```
-
+    ```sh
+    #!/bin/bash
+    #PBS -V
+    #PBS -N my_sleep_job
+    #PBS -m abe
+    sleep 20
+    ```
    Then execute via qsub:
-
+    
         qsub mysleepscript.sh
 
 When you execute qsub processes above, it will send you emails indicating the submission, start and end of jobs. It will also generate files storing the stdout and stderr from each job. These will be stored in different locations depending on how you submitted the job. For (1) above it will be in $HOME/pbs and for 2 and 3 it will be in the job submission directory.
