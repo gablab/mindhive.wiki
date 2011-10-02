@@ -40,7 +40,7 @@ There are multiple ways to submit jobs.
 
         echo "sleep 20" | qsub -V -N -m abe my_sleep_job
 
-3. Even more flexible and complex way. First create a shell script (mysleepscript.sh).
+3. Even more flexible and complex way. First create a shell script (mysleepscript.sh):
 
 ```sh
         #!/bin/bash
