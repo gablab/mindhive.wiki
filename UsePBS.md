@@ -12,7 +12,7 @@ if the above command results in an error, then please add the following snippet 
 
 ```sh
     # Setup the torque parallelization queue:
-    if [ $BASH ] && [ $TERM == "xterm" ]
+    if [ $BASH ] && [[ $TERM == xterm* ]]
     then
     	source /etc/profile.d/modules.sh
     	if [ `hostname` == "ba3" ]
