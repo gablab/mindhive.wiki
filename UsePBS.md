@@ -17,9 +17,9 @@ if the above command results in an error, then please add the following snippet 
     	source /etc/profile.d/modules.sh
     	if [ `hostname` == "ba3" ]
     	then
-    		module list &> /tmp/tkp.ants.torquecheck.tmp
-    		checkForTorque=`cat /tmp/tkp.ants.torquecheck.tmp | grep -c torque`
-    		rm -f /tmp/tkp.ants.torquecheck.tmp
+    		module list &> /tmp/$USER.ants.torquecheck.tmp
+    		checkForTorque=`cat /tmp/$USER.ants.torquecheck.tmp | grep -c torque`
+    		rm -f /tmp/$USER.ants.torquecheck.tmp
     		if [ $checkForTorque -lt 1 ]
     		then	
     			module add torque
