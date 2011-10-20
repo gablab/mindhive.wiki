@@ -1,7 +1,11 @@
-[How do I use the PBS submission system?](usePBS)
+How do I ...
 
-[How do I run an interactive job that uses a lot of memory and/or cpu?](intensejob)
+[... use the PBS submission system?](usePBS)
 
-[How do I sign up for mailing lists](mailingList)
+[... run an interactive job that uses a lot of memory and/or cpu?](intensejob)
 
-[How do I connect using VNC client?](useVNC)
+[... sign up for mailing lists](mailingList)
+
+[... connect using VNC client?](useVNC)
+
+[... submit recon-all jobs?](reconAll)
