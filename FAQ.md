@@ -8,4 +8,4 @@ How do I ...
 
 [... connect using VNC client?](useVNC)
 
-[... submit recon-all jobs?](reconAll)
+[... submit recon-all jobs?](recon-all-using-PBS)
