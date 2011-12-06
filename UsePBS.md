@@ -17,13 +17,10 @@ if the above command results in an error, then please add the following snippet 
     	source /etc/profile.d/modules.sh
     	if [ `hostname` == "ba3" ]
     	then
-    		module list &> /tmp/$USER.torquecheck.tmp
-    		checkForTorque=`cat /tmp/$USER.torquecheck.tmp | grep -c torque`
-    		rm -f /tmp/$USER.torquecheck.tmp
-    		if [ $checkForTorque -lt 1 ]
-    		then	
-    			module add torque
-    		fi
+		if [ `module list 2>&1 | grep -c torque` -lt 1 ]
+		then	
+			module add torque
+		fi
     	fi
     fi
 ```
