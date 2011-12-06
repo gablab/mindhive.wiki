@@ -11,18 +11,18 @@ To enable the job submission system you need to first add PBS to the list of ava
 if the above command results in an error, then please add the following snippet to your .bashrc file.
 
 ```sh
-    # Setup the torque parallelization queue:
-    if [ $BASH ] && [[ $TERM == xterm* ]]
+# Setup the torque parallelization queue:
+if [ $BASH ] && [[ $TERM == xterm* ]]
+then
+    source /etc/profile.d/modules.sh
+    if [ `hostname` == "ba3" ]
     then
-    	source /etc/profile.d/modules.sh
-    	if [ `hostname` == "ba3" ]
-    	then
-		if [ ! `module list 2>&1 | grep -c torque` ]
-		then	
-			module add torque
-		fi
-    	fi
+        if [ ! `module list 2>&1 | grep -c torque` ]
+        then	
+            module add torque
+        fi
     fi
+fi
 ```
 
 **Submitting jobs**
