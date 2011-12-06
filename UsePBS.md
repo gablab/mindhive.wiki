@@ -17,10 +17,7 @@ then
     source /etc/profile.d/modules.sh
     if [ `hostname` == "ba3" ]
     then
-        if [ ! `module list 2>&1 | grep -c torque` ]
-        then	
-            module add torque
-        fi
+        module add torque
     fi
 fi
 ```
