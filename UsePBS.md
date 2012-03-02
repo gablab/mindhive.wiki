@@ -49,6 +49,15 @@ There are multiple ways to submit jobs.
 
 When you execute qsub processes above, it will send you emails indicating the submission, start and end of jobs. It will also generate files storing the stdout and stderr from each job. These will be stored in different locations depending on how you submitted the job. For (1) above it will be in $HOME/pbs and for 2 and 3 it will be in the job submission directory.
 
+**Performing interactive jobs**
+
+Log into your lab's login node via nx, vnc or ssh and then execute:
+
+   ```
+   qsub -IVX -q interactive
+   ```
+The `I` says it's interactive, `V` says use my environment variables an `X` says export display. 
+
 **Submitting MATLAB jobs to the queue**
 
 
