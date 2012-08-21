@@ -16,3 +16,8 @@ You can always see help by typing:
 recon-all-pbs -h
 ```
 
+While the above commands allow submitting fresh recon-all jobs to the queue, other jobs can be submitted quite easily with the `ezsub` command.
+
+```bash
+ezsub -h
+```
