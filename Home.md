@@ -2,3 +2,5 @@
 ---
 
 [Frequently asked questions](wiki/FAQ)
+
+[Guidelines for imaging studies](wiki/Guidelines)
