@@ -1,9 +1,9 @@
 # Evolving Guidelines for imaging studies
 
-[Acquisition](wiki/acquisition_guidelines)
+[Acquisition](acquisition_guidelines)
 
-[dMRI Analysis](wiki/dMRI_guidelines)
+[dMRI Analysis](dMRI_guidelines)
 
-[fMRI Analysis](wiki/fMRI_guidelines)
+[fMRI Analysis](fMRI_guidelines)
 
-[sMRI Analysis](wiki/sMRI_guidelines)
+[sMRI Analysis](sMRI_guidelines)
