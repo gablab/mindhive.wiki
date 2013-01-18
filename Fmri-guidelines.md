@@ -97,5 +97,5 @@ d.	Independence: Avoid double dipping “voodoo”
 
 	d) cross validation >>
 
-d.	Extract mean BETA/cope values for within and between group differences in order to understand what is driving the result. Especially, for _parametric modulation_ and _interactions_.
+e.	Extract mean BETA/Con values for within and between group differences in order to understand what is driving the result. Especially, for _parametric modulation_ and _interactions_.
 
