@@ -10,7 +10,7 @@
 
 ### Slice Timing (Optional)
  
-Slice timing performs a phase shift to correct event related fMRI for differences in acquisition time between slices in a TR. May spread artifacts depending on interpolation method.  
+Slice timing performs a phase shift to correct event related fMRI for differences in acquisition time between slices in a TR. May spread artifacts depending on interpolation method. Longer the TR, more relevant it is. Typically recommended.
 
 Skip For Sparse/Clustered Sparse: TA << TR;
 
