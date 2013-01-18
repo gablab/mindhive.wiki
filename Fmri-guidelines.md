@@ -58,7 +58,7 @@ Smoothing (a.k.a. spatial low pass filtering) averages data points with their ne
 
 2.	 QA (art) – detect outliers in global signal and motion 
 	 a.	Calculations done on Single Sessions (“runs”)
-	 b.	Thresholds: Tag outliers in global signal and motion, Z=3 is a recommended threshold for global signal intensity. (***Ref:  art Experiment) 
+	 b.	Thresholds: Tag outliers in global signal and motion, Z=3 is a recommended threshold for  global signal intensity. (***Ref:  art Experiment) 
 	Motion thresholds depend on subject population and whether PACE was used.
 	
 	<< Suggestion: use scan2scan motion calculation rather than scan2reference. Scan2Scan thresholds for typicals could range from [.5, 1] for children may need to 2mm scan2scan. >>
@@ -92,7 +92,8 @@ Smoothing (a.k.a. spatial low pass filtering) averages data points with their ne
 
 ##	Second Level Model Specification, Thresholds, ROI independence, Calculate BETAS!!
 
-a.	Use ANCOVAS for between group analyses when the groups statistically differed (e.g, behavior, artifactual time points, SCM)
+a.	Use ANCOVAS for between group analyses when the groups statistically differed (e.g, behavior, 
+        artifactual time points, SCM)
 
        [Mean centering](http://mumford.fmripower.org/mean_centering/)
 
