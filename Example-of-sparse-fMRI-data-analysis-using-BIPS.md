@@ -1,13 +1,13 @@
-## BIPS online resources: 
+## BIPS online resources 
 http://www.mit.edu/~keshavan/index.html
 https://github.com/INCF/BrainImagingPipelines/issues?page=1&state=open
 
 ***
-## Sparse experiment design: 
+## Sparse experiment design 
 TR=ISI=6 sec
 TA=2 sec
 ***
-## Bips workflow
+## Bips workflows
 ### Convert Dicoms to nifti (uuid: df490522b5ad11e19a4d001e4fb1404c)
      o	In /gablab/p/BILD/configs: bips -r dicom_conversion.json 
      o	The nifti files are then transferred to /xnat/data/BILD/Kids
@@ -15,7 +15,7 @@ TA=2 sec
      o	In /gablab/p/BILD/scripts: bash recon.sh <subjID> <#> (# is the number of the last structural scan according to the scaninfo.txt)
      o	The freesurfer files are saved in /xnat/surfaces/BILD/Kids
 ### Structural normalization to a template (uuid: 21abfee68e2211e181190019b9f22493)
-     o	4-11: ANTS_pediatric_mask.nii;
+     o	4-11 yrs old: ANTS_pediatric_mask.nii;
      o	In /gablab/p/BILD/configs: bips –r normalizestruc.json
      o	The output generate a folder for each subject in /gablab/p/BILD/data_kids/MRI/ants
 ### Preprocessing (uuid: 7757e3168af611e1b9d5001e4fb1404c)
