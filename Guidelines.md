@@ -4,7 +4,7 @@
 
 [dMRI Analysis](dMRI_guidelines)
 
-[fMRI Analysis](fMRI_guidelines)
+[fMRI Analysis](Fmri-guidelines)
 
 [sMRI Analysis](sMRI_guidelines)
 
