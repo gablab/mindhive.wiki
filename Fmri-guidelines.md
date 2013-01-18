@@ -17,6 +17,7 @@ Skip For Sparse/Clustered Sparse: TA << TR;
 For continuous: TA = (TR/#_slices)*(#_slices – 1);  
 
 [SPM] fMRI_T = 16 or # of slices, Adjust fMRI_T0 to reflect reference slice (e.g., if ref slice = 1, fMRI_T0 = 1, if ref slice = mid, fMRI_T0 = fMRI_T/2)
+
 [NIPY] Slice timing done concurrently with realignment - must specify order of slices.
 
 ### Realignment 
