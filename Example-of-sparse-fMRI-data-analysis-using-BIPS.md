@@ -33,7 +33,7 @@ TA=2 sec
 ### Check stimulus-correlated motion
      o	In /gablab/p/BILD/scripts: python extract_scm_phono.py
      o	The output file is a txt file with all the correlational covariance values between conditions and motion parameters.
-•	First level (uuid: 8efdb2a08f1711e1b160001e4fb1404c)
+### First level (uuid: 8efdb2a08f1711e1b160001e4fb1404c)
      o	In /gablab/p/BILD/configs: bips -r firstlevelphono.json
      o	The output folder is subject/BILDC3089/modelfit
      o	Bases: “none”:null -> force SPM/FSL not to do convolution (if not sparse, should use the default: "dgamma": {"derivs": false})
@@ -46,35 +46,35 @@ TA=2 sec
      o	Use_temporal_deriv: false (makes more sense to set as true, if collecting continuous data)
      o	Set contrasts
      o	Set regressors
-•	Optional: First level with ev files (uuid: 02e050aa486911e2b88d00259080ab1a) – to customize the included trials for each subject.
+### Optional: First level with ev files (uuid: 02e050aa486911e2b88d00259080ab1a) – to customize the included trials for each subject.
      o	In /gablab/p/BILD/configs: bips –r firstlevelphonoev.json
      o	Make sure each subject folder has two subfolder: contrasts and ev
      o	“Contrasts” folder contains the same contrast file for each subject: contrast.txt
      o	“ev” folder contains the same number of files as the product of run number and contrast number.
        •	Each ev file is named after the contrast name.run001
        •	Each ev file has three columns (tab delimited): onset time (in sec); event duration; and amplitude (set at 1, if not sure)
-•	Fixed effect (uuid: 7263507a8fe211e1b274001e4fb1404c)
+### Fixed effect (uuid: 7263507a8fe211e1b274001e4fb1404c)
      o	In /gablab/p/BILD/configs: bips -r firstlevelFXphono.json
      o	The output folder is subject/BILDC3089/fixedfx
      o	Put multiple runs together
-•	Warp the functional image using normalized structural image and coregistration (uuid: 3a2e211eab1f11e19fab0019b9f22493)
+### Warp the functional image using normalized structural image and coregistration (uuid: 3a2e211eab1f11e19fab0019b9f22493)
      o	In /gablab/p/BILD/configs: bips -r normalizefuncpho.json
      o	The output folder is subject/BILDC3089/smri
 
-==Select subjects for group analysis==
-•	Count outlier numbers:
+### Select subjects for group analysis
+* Count outlier numbers:
      o	In /gablab/p/BILD/data_kids/phono/MRI_data/subjects, perl outlier_count_pho.pl > out.txt
      o	The output text file is in the same folder
-•	Analyze whether the outlier number is correlated with conditions
+* Analyze whether the outlier number is correlated with conditions
      o	In /gablab/p/BILD/scripts: python /gablab/p/scripts/combine_outlier_phono.py
      o	The output file will be in /gablab/p/BILD/data_kids/phono/MRI_data/subjects
-•	>20% artifact
+* >20% artifact
      o	are outlier numbers different across conditions?
      o	are motion parameters different across conditions?
-•	Check scanning logs
-•	Check whether his/her in-scan task performance was an outlier
+* Check scanning logs
+* Check whether his/her in-scan task performance was an outlier
 
-•	Second-level
+### Second-level
      o	Within each group: one-sample ttest (uuid: f08f0a22ac0511e195e90019b9f22493)
      o	In /gablab/p/BILD/configs: bips -r groupttestphono.json
      o	Set do_randomise: true for stat correction using permutation 
@@ -82,9 +82,9 @@ TA=2 sec
      o	In /gablab/p/BILD/configs: bips –r groupmulti_phonoTD_beh.json
      o	add independent variables (age, behavior etc), nuisance regressors (scm, outlier number, etc.), load as a csv file (first column header must be id, must be comma delimited.)
      o	design matrix and contrast setting reference: http://mumford.fmripower.org/mean_centering/
-•	Group comparison
+### Group comparison
      o	If outlier numbers significantly differ between groups, add outlier number as nuisance regressor into the multiple regression analysis
      o	Consider using customized brain template for normalization
 
-Please contact me, if you run into any problems or need more clarification of this list. I am still learning as well. :)
+### Please contact me, if you run into any problems or need more clarification of this list. I am still learning as well. :)
 - Zhenghan
