@@ -7,6 +7,7 @@ https://github.com/INCF/BrainImagingPipelines/issues?page=1&state=open
 TR=ISI=6 sec
 TA=2 sec
 ***
+## Bips workflow
 •	Convert Dicoms to nifti (uuid: df490522b5ad11e19a4d001e4fb1404c)
      o	In /gablab/p/BILD/configs: bips -r dicom_conversion.json 
      o	The nifti files are then transferred to /xnat/data/BILD/Kids
