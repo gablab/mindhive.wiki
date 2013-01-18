@@ -44,7 +44,7 @@ Generate a single ANTS template across all subjects (even when you have multiple
 
 Smoothing (a.k.a. spatial low pass filtering) averages data points with their neighbors and should improve your signal to noise ratio. It blurs sharp edges because it suppresses the high frequency signal and enhances the low frequency signal.  In SPM, smoothing is based on the Gaussian curve and Full Width Half Maximum criterion: the width of the curve, at half its maximum height.  If you enter one value, SPM assumes you want isotropic [cubical] smoothing...thus, entering one value is the same as entering 3 equivalent values.  Alternatively, you can enter 3 different values to set a non-isotropic smoothing function, e.g., 7x7x12.  
 
-	<<Typically you enter values 2-3 times your voxel dimensions for group analyses, or minimal smoothing for individual subject space analyses>>
+<<Typically you enter values 2-3 times your voxel dimensions for group analyses, or minimal smoothing for individual subject space analyses>>
 
 ##	 QA and First Level Model Specification
 
@@ -95,5 +95,4 @@ c.	Independence: Avoid double dipping “voodoo”
 	d) cross validation >>
 
 d.	Extract mean BETA/cope values for within and between group differences in order to understand what is driving the result. Especially, for _parametric modulation_ and _interactions_.
-
 
