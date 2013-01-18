@@ -1,6 +1,6 @@
 ## BIPS online resources 
-http://www.mit.edu/~keshavan/index.html
-https://github.com/INCF/BrainImagingPipelines/issues?page=1&state=open
+* http://www.mit.edu/~keshavan/index.html
+* https://github.com/INCF/BrainImagingPipelines/issues?page=1&state=open
 
 ***
 ## Sparse experiment design 
