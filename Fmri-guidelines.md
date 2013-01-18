@@ -26,9 +26,11 @@ Make sure b-spline interpolation is used for reslicing (may skip reslicing when 
 
 Residual movement related variance:
 
- - Movement x susceptibility x distortion interaction (unwrap);  
- - Movement x suscept x dropout interaction;Spin history effects; 
- - inter-volume movement (may choose to include motion params in 1st level GLM – see below for SCM, may choose to perform field map correction (Manual_FieldMap_v2.0.pdf)
+ - Movement x susceptibility x distortion interaction;  
+ - Movement x suscept x dropout interaction;
+ - Spin history effects; 
+ - inter-volume movement 
+(may choose to include motion params in 1st level GLM – see below for SCM, may choose to perform field map correction (Manual_FieldMap_v2.0.pdf)
 
 ### Coregistration
 
