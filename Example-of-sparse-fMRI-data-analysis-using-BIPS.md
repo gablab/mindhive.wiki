@@ -86,5 +86,4 @@ TA=2 sec
      o	If outlier numbers significantly differ between groups, add outlier number as nuisance regressor into the multiple regression analysis
      o	Consider using customized brain template for normalization
 
-### Please contact me, if you run into any problems or need more clarification of this list. I am still learning as well. :)
-- Zhenghan
+### Please contact me, if you run into any problems or need more clarification of this list. I am still learning as well. :) - Zhenghan
