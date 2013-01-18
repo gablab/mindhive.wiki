@@ -53,7 +53,7 @@ Smoothing (a.k.a. spatial low pass filtering) averages data points with their ne
 1.   Check behavior
 2.	 QA (art) – detect outliers in global signal and motion 
 	 a.	Calculations done on Single Sessions (“runs”)
-	 b.	Thresholds: Tag outliers in global signal and motion, Z=3 is a recommended threshold for global signal intensity. (**Ref:  art Experiment) 
+	 b.	Thresholds: Tag outliers in global signal and motion, Z=3 is a recommended threshold for global signal intensity. (***Ref:  art Experiment) 
 	Motion thresholds depend on subject population and whether PACE was used.
 	
 	<< Suggestion: use scan2scan motion calculation rather than scan2reference. Scan2Scan thresholds for typicals could range from [.5,1] for children may need to 2mm scan2scan. >>
@@ -63,11 +63,11 @@ Smoothing (a.k.a. spatial low pass filtering) averages data points with their ne
 	 << Recommendation  Z=3 for global intensity threshold , motion 	derivative(scan2scan) threshold of [.5 1] or 2 for pediatric. Document # of outliers per subject, per condition, per group and between groups. If there is a significant difference between groups, either match groups on motion/artifacts and/or perform ANCOVA. >>
 
 3.	QA (art) SCM Stimulus correlated motion:  
-	The SCM option quantifies the degree of stimulus correlated motion based on the task onsets and motion parameters.  This mxn matrix of correlation coefficients is generated where m is the number of time points and n is the number of conditions in the experimental design.  This information may be useful when deciding on whether or not to include motion parameters as nuisance regressors in the first level GLM.  Including parameters as covariates can increase sensitivity, especially in event related designs.   However, if the motion parameters are correlated with the task conditions, including the parameters as covariates could eliminate task activation because one regresses out the variance associated with the task.  It has been shown that a modest degree of SCM (e.g. r = .2) may result in a significant decrease in spatial extent and T statistics (Johnstone et al., HBM, 2006). Between group differences in SCM may create artifactual between group differences in results (Ref:  Bullmore et al., HBM, 1999).  
+	The SCM option quantifies the degree of stimulus correlated motion based on the task onsets and motion parameters.  This mxn matrix of correlation coefficients is generated where m is the number of time points and n is the number of conditions in the experimental design.  This information may be useful when deciding on whether or not to include motion parameters as nuisance regressors in the first level GLM.  Including parameters as covariates can increase sensitivity, especially in event related designs.   However, if the motion parameters are correlated with the task conditions, including the parameters as covariates could eliminate task activation because one regresses out the variance associated with the task.  It has been shown that a modest degree of SCM (e.g. r = .2) may result in a significant decrease in spatial extent and T statistics (***Johnstone et al., HBM, 2006). Between group differences in SCM may create artifactual between group differences in results (Ref:  Bullmore et al., HBM, 1999).  
 
 	<< Recommendation  Check SCM per subject, per group, between groups. If you 	have a mean correlation > .2, may not want to include motion parameters in 	first level models. If there is a significant difference between groups, 	either match groups or perform ANCOVA. >>
 
-4.   Check design matrix always.
+4.       Check design matrix always.
  
 5.	 Check Power Spectra of task conditions (art, SPM) to determine appropriate HPF.
 
@@ -75,7 +75,7 @@ Smoothing (a.k.a. spatial low pass filtering) averages data points with their ne
 	
 6.	 Created analysis mask (e.g., Freesurfer, BET …) for first level model estimation. 32 Channel SNR profile is a U shaped curve, effects mask calculation in SPM.
 
-7.	 Create correct contrast weights (pos/neg weights should sum to 1/-1 respectively
+7.	 Create correct contrast weights (pos/neg weights should sum to 1/-1 respectively*
 
 
 ##	Second Level Model Specification, Thresholds, ROI independence, Calculate BETAS!!
