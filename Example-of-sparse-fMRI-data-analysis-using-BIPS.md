@@ -8,17 +8,17 @@ TR=ISI=6 sec
 TA=2 sec
 ***
 ## Bips workflow
-•	Convert Dicoms to nifti (uuid: df490522b5ad11e19a4d001e4fb1404c)
+### Convert Dicoms to nifti (uuid: df490522b5ad11e19a4d001e4fb1404c)
      o	In /gablab/p/BILD/configs: bips -r dicom_conversion.json 
      o	The nifti files are then transferred to /xnat/data/BILD/Kids
-•	Freesurfer Reconstruction
+### Freesurfer Reconstruction
      o	In /gablab/p/BILD/scripts: bash recon.sh <subjID> <#> (# is the number of the last structural scan according to the scaninfo.txt)
      o	The freesurfer files are saved in /xnat/surfaces/BILD/Kids
-•	Structural normalization to a template (uuid: 21abfee68e2211e181190019b9f22493)
+### Structural normalization to a template (uuid: 21abfee68e2211e181190019b9f22493)
      o	4-11: ANTS_pediatric_mask.nii;
      o	In /gablab/p/BILD/configs: bips –r normalizestruc.json
      o	The output generate a folder for each subject in /gablab/p/BILD/data_kids/MRI/ants
-•	Preprocessing (uuid: 7757e3168af611e1b9d5001e4fb1404c)
+### Preprocessing (uuid: 7757e3168af611e1b9d5001e4fb1404c)
      o	In /gablab/p/BILD/configs: bips -r preprocessingphono.json
      o	Coregistration: function -> structure; using the first volume of the first run as the reference volume.
      o	Motion correction mode: FSL
@@ -30,7 +30,7 @@ TA=2 sec
      o	Use field map:
         True: if stimulus-correlated motion exists and interested in the likely-distorted orbito-frontal/inferior temporal regions
         False: If no stimulus-correlated motion
-•	Check stimulus-correlated motion
+### Check stimulus-correlated motion
      o	In /gablab/p/BILD/scripts: python extract_scm_phono.py
      o	The output file is a txt file with all the correlational covariance values between conditions and motion parameters.
 •	First level (uuid: 8efdb2a08f1711e1b160001e4fb1404c)
@@ -73,7 +73,6 @@ TA=2 sec
      o	are motion parameters different across conditions?
 •	Check scanning logs
 •	Check whether his/her in-scan task performance was an outlier
-===============================
 
 •	Second-level
      o	Within each group: one-sample ttest (uuid: f08f0a22ac0511e195e90019b9f22493)
