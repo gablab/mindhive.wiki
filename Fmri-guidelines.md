@@ -82,7 +82,10 @@ a.	Use ANCOVAS for between group analyses when the groups statistically differed
 
 b.	Correct for Multiple Comparisons (e.g., FDR or FWE, whole brain, cluster, TFCE)
 
-c.	Independence: Avoid double dipping “voodoo”
+c.     Parametric Modulation may either be done with 2nd level contrast weights (e.g., [-1  0  1] for 
+       linear) or with first level parametric modulators (see note d)
+
+d.	Independence: Avoid double dipping “voodoo”
 
 	<< create independent ROI which can be from 
 
