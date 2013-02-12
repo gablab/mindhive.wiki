@@ -1,6 +1,6 @@
 The following script setups and creates all the files you need for quality assessment (including an automated one based on DTIPrep). Further this will generate a special `*_forfsl.bvec` that can be used with the FSL tools after this.
 
-  Summary
+  **Summary**
   - convert dicom to nrrd
   - run DTIPrep with default settings
   - convert QCed nrrd to nii
