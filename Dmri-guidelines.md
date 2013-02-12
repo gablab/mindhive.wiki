@@ -14,6 +14,7 @@ The following script setups and creates all the files you need for quality asses
 
 ```
 source /software/python/setup-nipype-0.7.sh
+source /etc/fsl/5.0/fsl.sh
 export PATH=/software/DTIPrep/130206:$PATH
 export LD_LIBRARY_PATH=/software/DTIPrep/130206
 ```
