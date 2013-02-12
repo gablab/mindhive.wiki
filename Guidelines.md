@@ -2,7 +2,7 @@
 
 [Acquisition](acquisition_guidelines)
 
-[dMRI Analysis](dMRI_guidelines)
+[dMRI Analysis](dMRI-guidelines)
 
 [fMRI Analysis](Fmri-guidelines)
 
