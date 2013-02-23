@@ -32,3 +32,9 @@ in addition to the dtiprep output you can look at the trk file that's generated 
 ```
 
 (remember to look at the control panel on the bottom right and right click on the Y value and select delete)
+
+to run this using the queue do:
+
+```
+echo "python /mindhive/gablab/satra/code/dmri/dicom2streamlines.py --dicomdir /path/2/dicoms --subject X2Q345" | qsub -q many -V
+```
