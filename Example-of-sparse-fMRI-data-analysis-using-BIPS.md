@@ -7,6 +7,15 @@
 TR=ISI=6 sec
 TA=2 sec
 ***
+***
+## Get Dicoms
+o   cd /mindhive/xnat/dicom_storage/project
+o   get_dicoms subjectID
+But if you ever mess up the subjectID like I have in the scanner, please do the following to manually transfer the data:
+o   mkdir ./subjectID/dicom
+o   rsync -auv yourID@sigma:/dicom/incoming/TrioTim-35115-20130702-142133-xxxx/ ./subjectID/dicom/ 
+
+***
 ## Bips workflows
 ### Convert Dicoms to nifti (uuid: df490522b5ad11e19a4d001e4fb1404c)
      o	In /gablab/p/BILD/configs: bips -r dicom_conversion.json 
