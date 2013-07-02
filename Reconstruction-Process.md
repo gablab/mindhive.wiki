@@ -29,4 +29,6 @@ Type in `$ iqstat -m` in the terminal.
 
 If there are issues, see [Troubleshooting](FreeSurfer-Troubleshooting).
 
+**Next step:** [[White Matter Edits]] or you're ready for final review!
+
 [[FreeSurfer Overview]]
