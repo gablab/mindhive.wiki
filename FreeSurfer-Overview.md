@@ -7,4 +7,4 @@ Skullstrip > Control Point Edits > Reconstruction > White Matter Edits > Reconst
 * [[Control Point Edits]]
 * [[White Matter Edits]]
 * [[Reconstruction Process]]
-* [[Troubleshooting]] (if necessary)
+* [Troubleshooting](FreeSurfer-Troubleshooting) (if necessary)
