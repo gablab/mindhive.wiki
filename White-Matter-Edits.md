@@ -13,4 +13,6 @@ After editing control points to include white matter that was outside of the sur
 
 4. **Recon the brain.** When you're done and satisfied, put the brain on the queue on ba3 (see [[Reconstruction Process]]).
 
+**Next step:** [[Reconstruction Process]]
+
 [[FreeSurfer Overview]]
