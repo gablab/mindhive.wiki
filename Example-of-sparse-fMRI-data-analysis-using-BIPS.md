@@ -4,16 +4,16 @@
 
 ***
 ## Sparse experiment design 
-TR=ISI=6 sec
-TA=2 sec
+* TR=ISI=6 sec
+* TA=2 sec
 ***
 ***
 ## Get Dicoms
-o   cd /mindhive/xnat/dicom_storage/project
-o   get_dicoms subjectID
+*   cd /mindhive/xnat/dicom_storage/project
+*   get_dicoms subjectID
 But if you ever mess up the subjectID like I have in the scanner, please do the following to manually transfer the data:
-o   mkdir ./subjectID/dicom
-o   rsync -auv yourID@sigma:/dicom/incoming/TrioTim-35115-20130702-142133-xxxx/ ./subjectID/dicom/ 
+*   mkdir ./subjectID/dicom
+*   rsync -auv yourID@sigma:/dicom/incoming/TrioTim-35115-20130702-142133-xxxx/ ./subjectID/dicom/ 
 
 ***
 ## Bips workflows
