@@ -60,6 +60,6 @@ You may find it helpful to toggle (check/uncheck volumes and surfaces) in order 
 - **Ctrl+F** allows surface toggling
 - **Ctrl+C** allows toggling between the two surfaces (make sure you are under surfaces tab to use this one)
 
-**Next step:** [[White Matter Edits]]
+**Next step:** [[Reconstruction Process]]
 
 [[FreeSurfer Overview]]
