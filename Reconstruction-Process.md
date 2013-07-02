@@ -27,6 +27,6 @@ Type in `$ iqstat -m` in the terminal.
 ![iqstat](http://www.mit.edu/~nayeonk/iqstat.png)  
 - When it’s no longer on the queue, it means it’s done. Open up the brain on FreeView and review the changes made by your edits. 
 
-If there are issues, see [[Troubleshooting]].
+If there are issues, see [Troubleshooting](wiki/FreeSurfer-Troubleshooting).
 
 [[FreeSurfer Overview]]
