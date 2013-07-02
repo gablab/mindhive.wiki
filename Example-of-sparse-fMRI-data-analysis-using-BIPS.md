@@ -6,7 +6,7 @@
 ## Sparse experiment design 
 * TR=ISI=6 sec
 * TA=2 sec
-***
+
 ## Get Dicoms
 *   cd /mindhive/xnat/dicom_storage/project
 *   get_dicoms subjectID
