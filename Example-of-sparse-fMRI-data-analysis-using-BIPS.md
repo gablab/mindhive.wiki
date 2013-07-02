@@ -10,7 +10,7 @@
 ## Get Dicoms
 *   cd /mindhive/xnat/dicom_storage/project
 *   get_dicoms subjectID
-**  But if you ever mess up the subjectID like I have in the scanner, please do the following to manually transfer the data
+*   **But if you ever mess up the subjectID like I have in the scanner, please do the following to manually transfer the data:**
 *   mkdir ./subjectID/dicom
 *   rsync -auv yourID@sigma:/dicom/incoming/TrioTim-35115-20130702-142133-xxxx/ ./subjectID/dicom/ 
 
