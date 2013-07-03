@@ -6,7 +6,7 @@ It's possible for things to go wrong while editing brains - here we have some co
 
 **If the white matter surfaces contain many big errors**, you may want to re-recon the brain from scratch - this will usually fix huge problems. If you decide to do this, do it **before** you make any CP/WM edits so you don't waste your time. To reprocess a brain from scratch, follow these steps:
 
-1. **Delete all of the brain's current files, EXCEPT `mri/orig/001.mgz`.** Go to the subject's folder and *before you do anything make sure `mri/orig/001mgz` exists*:
+1. **Delete all of the brain's current files, EXCEPT `mri/orig/001.mgz`.** Go to the subject's folder and *before you do anything make sure `mri/orig/001.mgz` exists*:
     ```bash
     $ cd /path/to/subjects/directory/subjectfoldername
     $ ls mri/orig
