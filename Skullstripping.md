@@ -64,7 +64,7 @@ It's super simple and fast!
     This takes *hours*. Let it run overnight. You can also use the above command to restore the brain if you mess up the brainmask and forgot to make a copy of it beforehand (which should never happen!!). To check on the status of the brain, use:
     ```bash
     $ iqstat -m
-   ```
+    ```
 
     Make sure it stays there when you first submit it so you know there's no error (see [Troubleshooting](FreeSurfer-Troubleshooting) if it disappears). When it's not there anymore, the job is done! It's a good idea to open FreeView and look at the brainmask again to make sure nothing went wrong.
 
