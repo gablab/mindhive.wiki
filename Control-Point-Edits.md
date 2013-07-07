@@ -21,7 +21,7 @@ On the left, you will see 3 tabs (Volumes, Surfaces, Point Sets) like this: ![Ta
 **Loading the Necessary Files**
 
 1. Volumes
-    - Click on ![freesurfer_load](http://www.mit.edu/~nayeonk/freesurfer_load.png) and go to the folder that contains the MRI volumes. Load `orig.mgz` and `wm.mgz` onto FreeView.
+    - Click on ![freesurfer_load](http://www.mit.edu/~nayeonk/freesurfer_load.png) and go to the folder that contains the MRI volumes (usually called `mri`). Load `orig.mgz` and `wm.mgz` onto FreeView.
     - For `wm.mgz` change the Color map from "Grayscale" to "Heat". *Make sure that the `wm` volume is above the `orig` volume.*
     - Play with the opacity of the `wm` volume until you see white/gray matter contrast. 
 
