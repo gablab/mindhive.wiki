@@ -59,6 +59,7 @@ You may find it helpful to toggle (check/uncheck volumes and surfaces) in order 
 - **Ctrl+V** allows volume toggling
 - **Ctrl+F** allows surface toggling
 - **Ctrl+C** allows toggling between the two surfaces (make sure you are under surfaces tab to use this one)
+- See [the official FreeView wiki](https://surfer.nmr.mgh.harvard.edu/fswiki/FreeviewGuide/FreeviewReference/FreeviewMouseCommands) for more shortcuts
 
 **Next step:** [[Reconstruction Process]]
 
