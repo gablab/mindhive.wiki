@@ -39,14 +39,14 @@ It's super simple and fast!
     $ freeview &
     ```
 
-    Open the volume files `brainmask.mgz` and `orig.mgz` from the `mri` folder, and make sure you put `brainmask` above `orig`. Change the colormap of `brainmask` to heat and lower the opacity a little bit so you can see it overlaid on `orig`. Now, skullstripping is based on the *watershed parameter*, which helps FreeSurfer make the brainmask. The default value is 25. If the red area of the brainmask volume includes some of the skull, you'll want to lower the watershed parameter. If the brainmask is too small and doesn't include some of the brain matter, you'll want to increase the watershed parameter. To change it, run `recon-all` as follows:
+    Open the Volume files `brainmask.mgz` and `orig.mgz` from the `mri` folder, and make sure you put `brainmask` above `orig`. Change the colormap of `brainmask` to heat and lower the opacity a little bit so you can see it overlaid on `orig`. Now, skullstripping is based on the *watershed parameter*, which helps FreeSurfer make the brainmask. The default value is 25. If the red area of the brainmask volume includes some of the skull, you'll want to lower the watershed parameter. If the brainmask is too small and doesn't include some of the brain matter, you'll want to increase the watershed parameter. To change it, run `recon-all` as follows:
     ```bash
     $ recon-all -skullstrip -wsthresh <watershed parameter> -clean-bm -no-wsgcaatlas -gcut -subjid <subject folder name>
     ```
 
     This command usually takes less than 2 minutes to run. Then you can reopen the brain volumes in FreeView and repeat the process until the brainmask is as good as possible. A good technique is to start by steadily lowering the watershed parameter by ~2 until it starts cutting into the brain, and then bump it back up so it includes the entire brain.
 
-3. **Recon the brain.** Once you deem the brainmask worthy, rerun `recon-all` on the brain by sending it to the queue on ba3. It's helpful to open a new terminal so you don't have to log out of ba8 or whatever other machine you're on. In the new terminal, SSH into ba3:
+3. **Recon the brain.** Once you deem the brainmask worthy, rerun `recon-all` on the brain by sending it to the queue on ba3. It's helpful to open a new terminal so you don't have to log out of ba8 or whichever other machine you're on. In the new terminal, SSH into ba3:
     ```bash
     $ ssh -X <username>@ba3.mit.edu
     ```
@@ -66,7 +66,7 @@ It's super simple and fast!
     $ iqstat -m
    ```
 
-    Make sure it stays there when you first submit it so you know there's no error. When it's not there anymore, the job is done! It's a good idea to open FreeView and look at the brainmask again to make sure nothing went wrong.
+    Make sure it stays there when you first submit it so you know there's no error (see [Troubleshooting](FreeSurfer-Troubleshooting) if it disappears). When it's not there anymore, the job is done! It's a good idea to open FreeView and look at the brainmask again to make sure nothing went wrong.
 
 **Next step:** [[Control Point Edits]]
 
