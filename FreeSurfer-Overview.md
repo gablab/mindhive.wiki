@@ -8,3 +8,5 @@ Skullstrip > Reconstruction > Control Point Edits > Reconstruction > White Matte
 * [[White Matter Edits]]
 * [[Reconstruction Process]]
 * [Troubleshooting](FreeSurfer-Troubleshooting) (if necessary)
+
+For more reference material, or if something is not listed here, see [the official FreeSurfer wiki](http://ftp.nmr.mgh.harvard.edu/fswiki/FreeSurferWiki).
