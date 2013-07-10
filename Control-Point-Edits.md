@@ -21,12 +21,12 @@ On the left, you will see 3 tabs (Volumes, Surfaces, Point Sets) like this: ![Ta
 **Loading the Necessary Files**
 
 1. Volumes
-    - Click on ![freesurfer_load](http://www.mit.edu/~nayeonk/freesurfer_load.png) and go to the folder that contains the MRI volumes (usually called `mri`). Load `orig.mgz` and `wm.mgz` onto FreeView.
+    - Click on ![freesurfer_load](http://www.mit.edu/~nayeonk/freesurfer_load.png) under the "Volumes" tab and go to the folder that contains the MRI volumes (usually called `mri`). Load `orig.mgz` and `wm.mgz` onto FreeView.
     - For `wm.mgz` change the Color map from "Grayscale" to "Heat". *Make sure that the `wm` volume is above the `orig` volume.*
     - Play with the opacity of the `wm` volume until you see white/gray matter contrast. 
 
 2. Surfaces
-    - Click on ![freesurfer_load](http://www.mit.edu/~nayeonk/freesurfer_load.png) again under the "Volumes" tab and this time, go to the folder that contains the surfaces (it's usually called `surf`). Load `lh.white` and `rh.white`.
+    - Now go under the "Surfaces" tab and click on the icon with the green '+'. This time, go to the folder that contains the surfaces (it's usually called `surf`). Load `lh.white` and `rh.white`.
 
 3. Point Sets  
 *This is essential to adding control points.*
