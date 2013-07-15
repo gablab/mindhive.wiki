@@ -110,3 +110,11 @@ Caveats: any output that requires a graphical output (plots, figures, motion gra
         qdel job_id (you can see your job ids by looking at qstat or iqstat)
 
    This is why it's important to name your job to reflect what it might be doing.
+
+3. Delete all your jobs one at a time (this is helpful if you have submitted a large number of jobs, where "qdel all" might cause problems for the submission server)
+
+        ~tkp/bin/qdel-all-my-jobs.sh
+
+4. You can also delete all of your jobs whose name includes a certain string: 
+
+        ~tkp/bin/qdel-all-my-jobs.sh estimate_model
