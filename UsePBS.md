@@ -97,7 +97,7 @@ Caveats: any output that requires a graphical output (plots, figures, motion gra
 
 1. pbsnodes: This command will give you the status of the queueing system.
 2. qstat: This will give you the status of the running jobs. The -f and -a flags give more/different info.
-3. ~tkp/bin/iqstat: This will open an interactive terminal that will provide an interactive view of the status of the queue and running jobs.
+3. ~tkp/bin/iqstat: This will open an interactive terminal that will provide an interactive view of the status of the queue and running jobs.  (If you do not have access to an X display, you can use ~tkp/bin/iqstat.sh instead.)
 
 **Deleting jobs**
 
