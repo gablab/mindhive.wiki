@@ -68,6 +68,13 @@ It's super simple and fast!
 
     Make sure it stays there when you first submit it so you know there's no error (see [Troubleshooting](FreeSurfer-Troubleshooting) if it disappears). When it's not there anymore, the job is done! It's a good idea to open FreeView and look at the brainmask again to make sure nothing went wrong.
 
+4. **Editing the pial surface**
+    To load pial surface and cortex image for more detailed editing, use the following script in the command line:
+    ```bash
+    freeview -v mri/T1.mgz mri/brainmask.mgz -f surf/lh.white:edgecolor=yellow surf/lh.pial:edgecolor=red surf/rh.white:edgecolor=yellow surf/rh.pial:edgecolor=red
+    ```
+Source: http://surfer.nmr.mgh.harvard.edu/fswiki/FsTutorial/PialEdits_freeview
+
 **Next step:** [[Control Point Edits]]
 
 [[FreeSurfer Overview]]
