@@ -83,7 +83,7 @@ With this framework, running this as a queue process becomes quite simple. Creat
     #!/bin/bash
     #PBS -V
     #PBS -N my_matlab_job
-    #PBS -m toddt
+    #PBS -m abe
     cd ~/the_directory_where_I_want_matlab_to_start
     matlab -nodesktop -nosplash < mymatlabcommands.m > mymatlaboutput.txt
 
