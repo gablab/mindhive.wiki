@@ -20,10 +20,17 @@
      o	In /gablab/p/BILD/configs: bips -r dicom_conversion.json 
      o	The nifti files are then transferred to /xnat/data/BILD/Kids
 ### Freesurfer Reconstruction
-     o	In /gablab/p/BILD/scripts: bash recon.sh <subjID> <#> (# is the number of the last structural scan according to the scaninfo.txt)
+     o	In /gablab/p/BILD/scripts: bash recon.sh <subjID> <#> (first # is the number of the last T1 scan according to the scaninfo.txt)
+     o	For scans with T2, use bash reconT2.sh <subjID> <#> <#> (first # is the number of the last T1 scan and the second # is the number of the last T2 scan)
      o	The freesurfer files are saved in /xnat/surfaces/BILD/Kids
-### Structural normalization to a template (uuid: 21abfee68e2211e181190019b9f22493)
+### Creating a customized template
+     o	In /gablab/p/BILD/brain_template: template_creation_workflow.py
+     o	The output file will be located in ./template. The final template is ANTS_template_template.nii.gz
+     o	To normalize the group template to MNI space: Run this command in the directory of /gablab/p/BILD/brain_template:
+bash /software/ANTS/versions/120222/bin//antsIntroduction.sh -d 3 -r MNI152_T1_2mm_brain.nii -i ./template/ANTS_template_template.nii.gz -o groupMNI
+### Structural normalization to a template using bips (uuid: 21abfee68e2211e181190019b9f22493)
      o	4-11 yrs old: ANTS_pediatric_mask.nii;
+     o	Or the group template in MNI space
      o	In /gablab/p/BILD/configs: bips –r normalizestruc.json
      o	The output generate a folder for each subject in /gablab/p/BILD/data_kids/MRI/ants
 ### Preprocessing (uuid: 7757e3168af611e1b9d5001e4fb1404c)
@@ -38,9 +45,6 @@
      o	Use field map:
         True: if stimulus-correlated motion exists and interested in the likely-distorted orbito-frontal/inferior temporal regions
         False: If no stimulus-correlated motion
-### Check stimulus-correlated motion
-     o	In /gablab/p/BILD/scripts: python extract_scm_phono.py
-     o	The output file is a txt file with all the correlational covariance values between conditions and motion parameters.
 ### First level (uuid: 8efdb2a08f1711e1b160001e4fb1404c)
      o	In /gablab/p/BILD/configs: bips -r firstlevelphono.json
      o	The output folder is subject/BILDC3089/modelfit
@@ -54,6 +58,11 @@
      o	Use_temporal_deriv: false (makes more sense to set as true, if collecting continuous data)
      o	Set contrasts
      o	Set regressors
+### Check stimulus-correlated motion
+     o	In /gablab/p/BILD/scripts: python extract_scm_phono.py
+     o	The output file is a txt file with all the correlational covariance values between conditions and motion parameters.
+     o	OR In /gablab/p/BILD/configs: bips -r stim_motion_phono.json
+     o	The output files are the total number of outliers in each condition and the correlation coefficient between the conditions and the motion parameters, saved in Stimulation_Motion folder in each subject's folder
 ### Optional: First level with ev files (uuid: 02e050aa486911e2b88d00259080ab1a) – to customize the included trials for each subject.
      o	In /gablab/p/BILD/configs: bips –r firstlevelphonoev.json
      o	Make sure each subject folder has two subfolder: contrasts and ev
@@ -65,9 +74,14 @@
      o	In /gablab/p/BILD/configs: bips -r firstlevelFXphono.json
      o	The output folder is subject/BILDC3089/fixedfx
      o	Put multiple runs together
-### Warp the functional image using normalized structural image and coregistration (uuid: 3a2e211eab1f11e19fab0019b9f22493)
+### Warp the functional image using normalized structural image and coregistration (uuid: 3a2e211eab1f11e19fab0019b9f22493) - can be skipped and do 1-step interpolation as below
      o	In /gablab/p/BILD/configs: bips -r normalizefuncpho.json
      o	The output folder is subject/BILDC3089/smri
+### Combining bbregister, fsl and ants to warp functional images 
+     o	In /gablab/p/BILD/scripts: <python BILDwarp.py>
+     o	The output folder is subject/BILDC3089/warped
+
+***
 
 ### Select subjects for group analysis
 * Count outlier numbers:
@@ -82,16 +96,21 @@
 * Check scanning logs
 * Check whether his/her in-scan task performance was an outlier
 
+***
+
 ### Second-level
      o	Within each group: one-sample ttest (uuid: f08f0a22ac0511e195e90019b9f22493)
      o	In /gablab/p/BILD/configs: bips -r groupttestphono.json
-     o	Set do_randomise: true for stat correction using permutation 
+     o	Set do_randomise: true for stat correction using permutation.
+     o	After do_randomise, the output files are threshold-free (tfce, 1-pvalue). If cluster size and location need to be reported, run these two commands:
+     o	fslmaths OneSampleT_tfce_corrp_tstat1.nii.gz  -thr 0.95 -bin -mul OneSampleT_tstat1.nii.gz OneSampleT_threshold0.05_tstat1.nii.gz
+     o	cluster --in=OneSampleT_threshold0.05_tstat1.nii.gz --thresh=0.01 --oindex=OneSampleT_cluster_index --olmax=OneSampleT_lmax.txt --osize=OneSampleT_cluster_size
+     o	Or set do_randomise: false and do_correction: true for FSL FDR correction, z-value is the voxel-wise threshold: 2.3 (<0.01); p-value is the cluster-wise threshold: usually 0.05
      o	Multiple regression (uuid: 51ef1decba6711e18fda001e4fb1404c): 
      o	In /gablab/p/BILD/configs: bips –r groupmulti_phonoTD_beh.json
      o	add independent variables (age, behavior etc), nuisance regressors (scm, outlier number, etc.), load as a csv file (first column header must be id, must be comma delimited.)
      o	design matrix and contrast setting reference: http://mumford.fmripower.org/mean_centering/
 ### Group comparison
      o	If outlier numbers significantly differ between groups, add outlier number as nuisance regressor into the multiple regression analysis
-     o	Consider using customized brain template for normalization
 
 ### Please contact me, if you run into any problems or need more clarification of this list. I am still learning as well. :) - Zhenghan
