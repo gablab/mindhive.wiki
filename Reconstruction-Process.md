@@ -21,8 +21,7 @@ $ echo "recon-all -autorecon2-wm -autorecon3 -subjid <Subject Folder Name>" | qs
 *This will also take ~10 hours.*
 
 **Checking Your Status**  
-Type in `$ iqstat -m` in the terminal.
-- `-m` gives your own jobs
+Type in `$ squeue -u <username>` in the terminal.
 - Make sure that the job is on the queue by ensuring that the **S** column says **R**, the job color is blue, and that the **Time** is elapsing.  Your subject folder name will appear in the **Name** column.
 ![iqstat](http://www.mit.edu/~nayeonk/iqstat.png)  
 - When it’s no longer on the queue, it means it’s done. Open up the brain on FreeView and review the changes made by your edits. 
