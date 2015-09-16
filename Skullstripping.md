@@ -4,12 +4,12 @@
 
 It's super simple and fast!
 
-1. **Set up the directory pathway.** You'll have to SSH into the computer you'll be working from (usually you'll want ba8), by entering into the terminal:
+1. **Set up the directory pathway.** You'll have to SSH into the computer you'll be working from (usually you'll want openmind), by entering into the terminal:
     ```bash
-    $ ssh -X <username>@ba8.mit.edu
+    $ ssh -X <username>@openmind.mit.edu
     ```
 
-    It will prompt you for the password; once you enter it you'll be logged in remotely to ba8. Then you'll want to move to the main directory of your study where the subject folders are held, by running `$ cd /path/to/subjects/directory`. For example the START brains are located in `/mindhive/xnat/surfaces/START` so you'd enter:
+    It will prompt you for the password; once you enter it you'll be logged in remotely to openmind. Then you'll want to move to the main directory of your study where the subject folders are held, by running `$ cd /path/to/subjects/directory`. For example the START brains are located in `/mindhive/xnat/surfaces/START` so you'd enter:
     ```bash
     $ cd /mindhive/xnat/surfaces/START
     ```
@@ -46,9 +46,9 @@ It's super simple and fast!
 
     This command usually takes less than 2 minutes to run. Then you can reopen the brain volumes in FreeView and repeat the process until the brainmask is as good as possible. A good technique is to start by steadily lowering the watershed parameter by ~2 until it starts cutting into the brain, and then bump it back up so it includes the entire brain.
 
-3. **Recon the brain.** Once you deem the brainmask worthy, rerun `recon-all` on the brain by sending it to the queue on ba3. It's helpful to open a new terminal so you don't have to log out of ba8 or whichever other machine you're on. In the new terminal, SSH into ba3:
+3. **Recon the brain.** Once you deem the brainmask worthy, rerun `recon-all` on the brain by sending it to the queue on openmind. It's helpful to open a new terminal so you don't have to log out of openmind or whichever other machine you're on. In the new terminal, SSH into openmind:
     ```bash
-    $ ssh -X <username>@ba3.mit.edu
+    $ ssh -X <username>@openmind.mit.edu
     ```
 
     Enter the password, and set up the subjects directory again:
